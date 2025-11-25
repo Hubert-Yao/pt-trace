@@ -1,0 +1,39 @@
+# Build output
+build/
+*.ko
+*.o
+*.mod
+*.mod.*
+*.order
+*.symvers
+Module.symvers
+modules.order
+.tmp_versions/
+*.cmd
+
+# Test binaries
+tests/basic/test_basic
+tests/basic/test_stress
+tests/lkm/*/test_*
+!tests/lkm/*/*.c
+!tests/lkm/*/*.sh
+
+# Userspace binaries
+userspace/pt_tracer
+
+# PT trace data files
+*.dat
+pt_trace_*.dat
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Core dumps
+core
+core.*
+vgcore.*
